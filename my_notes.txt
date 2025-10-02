@@ -1,0 +1,3 @@
+Hoy estoy practicando Java con archivos.
+Estoy aprendiendo a escribir y leer archivos de texto.
+Es importante cerrar los archivos después de usarlos.
